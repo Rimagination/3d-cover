@@ -1,0 +1,19 @@
+units("mm")
+n = 5
+pitch = 1.15
+r = 0.34
+base_h = 0.56
+plate_h = 0.45
+rim_h = 0.085
+side = pitch*n + 0.62
+edge = pitch*(n-1)/2
+_holes = cyl(r,plate_h+0.2,segs=48,at=(-edge,-edge,base_h+plate_h/2)) | array(n,(pitch,0,0)) | array(n,(0,pitch,0))
+frame = box(side+2.3,side+2.3,base_h) | bevel(vertical,0.65,segs=8)
+  | cut(box(side-0.42,side-0.42,base_h+0.2) | bevel(vertical,0.22,segs=5))
+  | align_z0(0) | mat("ceramic",color=(0.045,0.093,0.17),metallic=0.28,roughness=0.32)
+plate = box(side,side,plate_h) | bevel(vertical,0.32,segs=6) | align_z0(base_h)
+  | cut(_holes)
+  | mat("oxide",color=(0.075,0.46,0.53),metallic=0.37,roughness=0.30)
+rims = pipe(r+0.12,r+0.02,rim_h,segs=48) | align_z0(base_h+plate_h) | move(-edge,-edge,0)
+  | array(n,(pitch,0,0)) | array(n,(0,pitch,0))
+  | mat("gold",color=(0.94,0.55,0.15),metallic=0.84,roughness=0.21)

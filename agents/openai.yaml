@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Cover"
+  short_description: "从一张照片重建三维场景，或把新研究设计成封面，交付前主动找差异并修正"
+  default_prompt: "用 $3d-cover 把这篇研究中最值得看见的发现做成三维封面，构图和工具你来选。"

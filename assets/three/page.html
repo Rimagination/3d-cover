@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}} · Three.js</title>
+<!--license-->
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e36;background:#f5f6f2;font:15px/1.55 "Microsoft YaHei",sans-serif;--teal:#13695e;--muted:#51696d}button,input,label{font:inherit;cursor:pointer}button{border:0;color:inherit;background:none;padding:0;transition:background .15s;border-radius:6px}button:focus-visible,input:focus-visible{outline:3px solid #ea9852;outline-offset:4px}button:hover{background:#e1eae6}button:disabled{opacity:.42;cursor:wait}button.active{background:#dcece5;color:#0a5c51;font-weight:700}
+[hidden]{display:none!important}
+header{display:flex;align-items:center;justify-content:space-between;margin:0 auto 24px;padding:18px 0;border-bottom:1px solid #cad4d0;font-size:13px;color:#51696d}
+header strong{display:flex;align-items:center;gap:11px;color:#0c6058;letter-spacing:2px;font:700 15px Arial,sans-serif}svg{vertical-align:middle}main{max-width:1100px;margin:auto;width:92%;padding-bottom:24px}
+section{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(302px,1fr);align-items:center;gap:6%}
+article{min-width:0}figure{margin:auto;position:relative;width:min(100%,calc((100vh - 155px)*{{aspect}}));min-width:min(100%,330px);aspect-ratio:{{aspect}};background:#e0eced;box-shadow:0 9px 29px #17282a18;overflow:hidden}
+figure canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}figure canvas:active{cursor:grabbing}
+figcaption{text-align:center;font-size:13px;margin:14px auto 0;color:var(--muted)}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:28px;background:#e5efed}
+aside{min-width:0;overflow-wrap:anywhere;max-width:412px;padding-bottom:12px}h1{font-size:clamp(30px,3.1vw,43px);line-height:1.17;letter-spacing:-.04em;margin:8px 0 13px}
+p{margin:0;color:var(--muted)}details{font-size:13px;color:var(--muted);margin-top:16px}summary{cursor:pointer}details p{margin-top:6px}
+.kicker{font:700 12px/1.6 Arial,sans-serif;color:var(--teal);letter-spacing:1.4px}
+hr{border:0;border-top:1px solid #d1dbd7;margin:24px 0 20px}h2{font-size:14px;margin:0 0 11px;color:#345158}
+.row,nav,label{display:flex;align-items:center;justify-content:space-between}
+.row button{font-size:13px;color:var(--teal);padding:3px 7px;margin:-11px -7px 0 0}
+nav{gap:5px;border:1px solid #d0d9d7;padding:4px;border-radius:9px}nav button{flex:1;padding:8px 4px;white-space:nowrap;font-size:14px}
+label{min-height:40px;gap:10px}label span{flex:1}#layers{max-height:255px;overflow:auto;padding-right:6px}button:focus-visible{outline-offset:1px}label i{width:12px;height:12px;border-radius:50%;background:var(--tone)}
+input{accent-color:var(--teal)}input[type=checkbox]{width:18px;height:18px}
+input[type=range]{width:100%;margin:2px 0 10px}output{font-variant-numeric:tabular-nums;color:var(--teal)}
+.actions{display:flex;gap:10px;margin-top:22px} .actions button{display:flex;justify-content:center;align-items:center;gap:10px;flex:1;border:1px solid #b6c8c3;padding:12px}
+button#png{background:#0c635a;color:#fff;border-color:#0c635a}button#png:hover{background:#084b44}
+#hint{font-size:13px;margin-top:12px}#counts{font-size:13px;color:#566f72;margin:10px 0 0;font-variant-numeric:tabular-nums}
+@media(max-width:740px){main{max-width:510px}header{margin-bottom:16px;padding:12px 0}section{display:block}figure{width:min(100%,calc(56vh * {{aspect}}));min-width:0}aside{max-width:100%;padding-top:21px}hr{margin:16px 0}figcaption{margin:8px 0 0}}
+</style></head>
+<body ><main><header><strong><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35"><circle cx="12" cy="12" r="10.5"/><ellipse cx="12" cy="12" rx="5" ry="10.5"/><path d="M2 12H22M4 6Q12 10 20 6M4 18Q12 14 20 18"/></svg>3D COVER</strong><span>Three.js　/　WebGL</span></header>
+<section><article><figure><div id="load">正在载入三维场景…</div></figure><figcaption>拖动旋转　·　滚轮缩放　·　右键平移</figcaption></article>
+<aside>
+<p class="kicker">{{mode}}</p>
+<h1>{{title}}</h1>
+<p id="caption"></p>
+<div id="counts"></div><hr>
+<div class="row"><h2>观察角度</h2><button id="reset">↺ 复位</button></div>
+<nav><button data-view="0" class="active">正面</button><button data-view="1">斜侧</button><button data-view="2">局部特写</button></nav><hr>
+<div id="parameters" hidden><h2>形态参数</h2><div id="sliders"></div></div>
+<div id="visibility" hidden><h2>显示图层</h2><div id="layers"></div></div>
+<div class="actions"><button id="png" disabled>↓　导出 PNG</button><button id="glb" disabled>↓　导出 GLB</button></div>
+<p id="hint" role="status">高清导出为 {{width}} × {{height}} 像素</p>
+</aside></section></main>
+<script type="application/octet-stream" id="data"><!--model--></script>
+<script><!--program--></script></body></html>
