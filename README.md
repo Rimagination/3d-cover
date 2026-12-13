@@ -13,6 +13,10 @@
 
 我们把设计和复刻 89 张科学封面的经验，整理成了 3D Cover 这套 AI Agent 技能。做原创时，Agent 会围绕论文的核心发现尝试不同构图。做复刻时，它会在交稿前对照原图，修正结构、材质、光影和排版上的偏差，减少反复改稿。想获得最佳效果，我们推荐优先使用 **GPT-6.3 Astra**，也欢迎尝试其他模型。
 
+> **我们已经走过的弯路，你不必再走一遍。**
+>
+> 从制作封面、打磨技能到搭建 CoverLab，整个项目累计处理约 **8.57 亿 tokens**（含缓存读取）。用 GPT-6.3 Astra 单独制作的 3 张封面，从接到任务到高清出图，平均每张约 **15 分钟**，非缓存输入与输出合计约 **10 万 tokens**。
+
 <p align="center">
   <a href="https://coverlab.scansci.com/#3d/lab-iron"><img src="assets/readme/lab-iron.webp" width="32%" alt="入夜凝铁。橙红色行星背光处的铁滴映出昼侧的光，点开可旋转模型"></a>
   <a href="https://coverlab.scansci.com/#3d/lab-flight"><img src="assets/readme/lab-flight.webp" width="32%" alt="空气里的降落伞。发光的涡环悬在蒲公英冠毛上方，点开可分层查看"></a>
@@ -161,6 +165,10 @@ node scripts/build_three.mjs --scene assets/three/plume.js --title "地幔柱形
 ## 3D Cover for AI Agents
 
 3D Cover is an AI agent skill built from our experience designing and reconstructing 89 scientific covers. For an original design, the agent reads the paper and tries several compositions to find one that makes the key discovery clear. For a reconstruction, it checks the geometry, materials, lighting and typography against the reference and corrects discrepancies before you review the draft. For best results, we recommend starting with **GPT-6.3 Astra**. You can also try other models.
+
+> **We learned the hard way so you don’t have to.**
+>
+> Creating the covers, refining the skill and building CoverLab took about **857 million tokens** across the project, including cache reads. In three individual runs with GPT-6.3 Astra, we averaged **15 minutes** from prompt to high-resolution cover and about **100,000 tokens** per cover, counting uncached input and all output.
 
 If your agent supports [SKILL.md](SKILL.md), follow its instructions for loading a skill directory. In Codex, for example, open the folder containing `SKILL.md` and ask Codex to install it as a personal skill named `3d-cover`. Start a new conversation, attach a paper and try this prompt.
 
