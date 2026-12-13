@@ -15,7 +15,7 @@
 
 > **我们已经走过的弯路，你不必再走一遍。**
 >
-> 从制作封面、打磨技能到搭建 CoverLab，整个项目累计处理约 **8.57 亿 tokens**（含缓存读取）。用 GPT-6.3 Astra 单独制作的 3 张封面，从接到任务到高清出图，平均每张约 **15 分钟**，非缓存输入与输出合计约 **10 万 tokens**。
+> 从制作封面、打磨技能到搭建 CoverLab，整个项目累计处理约 **8.57 亿 tokens**（含缓存读取）。用 GPT-6.3 Astra 批量制作 5 张原创封面，从选题到交付，平均每张用时约 **3 分半钟**，非缓存输入与输出合计约 **2 万 tokens**。
 
 <p align="center">
   <a href="https://coverlab.scansci.com/#3d/lab-iron"><img src="assets/readme/lab-iron.webp" width="32%" alt="入夜凝铁。橙红色行星背光处的铁滴映出昼侧的光，点开可旋转模型"></a>
@@ -168,7 +168,7 @@ node scripts/build_three.mjs --scene assets/three/plume.js --title "地幔柱形
 
 > **We learned the hard way so you don’t have to.**
 >
-> Creating the covers, refining the skill and building CoverLab took about **857 million tokens** across the project, including cache reads. In three individual runs with GPT-6.3 Astra, we averaged **15 minutes** from prompt to high-resolution cover and about **100,000 tokens** per cover, counting uncached input and all output.
+> Creating the covers, refining the skill and building CoverLab took about **857 million tokens** across the project, including cache reads. In a batch of five original covers made with GPT-6.3 Astra, we averaged about **3.5 minutes** and **20,000 tokens** per cover from topic selection to delivery, counting uncached input and all output.
 
 If your agent supports [SKILL.md](SKILL.md), follow its instructions for loading a skill directory. In Codex, for example, open the folder containing `SKILL.md` and ask Codex to install it as a personal skill named `3d-cover`. Start a new conversation, attach a paper and try this prompt.
 
