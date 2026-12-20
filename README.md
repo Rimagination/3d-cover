@@ -7,6 +7,8 @@
 
 **给 AI Agent 一篇论文，设计一张科学封面。给它一张参考图，重建可编辑的三维场景。**
 
+**Design a scientific journal cover from a paper or build an editable 3D scene from a reference.** Start with the abstract and a key figure. Identify what the scene must preserve, such as the number of layers or the direction of a flow, before choosing materials and lighting.
+
 [89 件作品](https://coverlab.scansci.com/) · [安装](#start) · [复刻](#studies) · [离线示例](#demo) · [English](#english)
 
 </div>
