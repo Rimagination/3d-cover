@@ -5,19 +5,13 @@
 
 # 3D Cover
 
+**简体中文** · [English](./README.en.md)
+
 **给 AI Agent 一篇论文，设计一张科学封面。给它一张参考图，重建可编辑的三维场景。**
 
-**Design a scientific journal cover from a paper or build an editable 3D scene from a reference.** Start with the abstract and a key figure. Identify what the scene must preserve, such as the number of layers or the direction of a flow, before choosing materials and lighting.
-
-[89 件作品](https://coverlab.scansci.com/) · [安装](#start) · [复刻](#studies) · [离线示例](#demo) · [English](#english)
+[89 件作品](https://coverlab.scansci.com/) · [安装](#start) · [复刻](#studies) · [离线示例](#demo)
 
 </div>
-
-我们把设计和复刻 89 张科学封面的经验，整理成了 3D Cover 这套 AI Agent 技能。做原创时，Agent 会围绕论文的核心发现尝试不同构图。做复刻时，它会在交稿前对照原图，修正结构、材质、光影和排版上的偏差，减少反复改稿。想获得最佳效果，我们推荐优先使用 **GPT-6.3 Astra**，也欢迎尝试其他模型。
-
-> **我们已经走过的弯路，你不必再走一遍。**
->
-> 从制作封面、打磨技能到搭建 CoverLab，整个项目累计处理约 **8.57 亿 tokens**（含缓存读取）。用 GPT-6.3 Astra 批量制作 5 张原创封面，从选题到交付，平均每张用时约 **3 分半钟**，非缓存输入与输出合计约 **2 万 tokens**。
 
 <p align="center">
   <a href="https://coverlab.scansci.com/#3d/lab-iron"><img src="assets/readme/lab-iron.webp" width="32%" alt="入夜凝铁。橙红色行星背光处的铁滴映出昼侧的光，点开可旋转模型"></a>
@@ -46,6 +40,8 @@
 ```text
 请把当前目录安装为我的个人 Codex 技能 3d-cover，保留配套脚本、模板和参考文档。已有同名技能时，先比较并保留我的修改。
 ```
+
+如果论文尚未公开，先确认摘要、关键图片和数据可以交给当前模型服务处理。初次试用可只提供一份公开摘要和一张关键图，请 Agent 先给构图草案，核对层次、方向和结构数量后再决定是否渲染。
 
 在新会话中输入 `$3d-cover`，附上材料。按任务选一句就能开始。
 
@@ -162,20 +158,18 @@ node scripts/build_three.mjs --scene assets/three/plume.js --title "地幔柱形
 
 作品均为独立研究与设计练习。原创试排不代表获期刊采用。投稿或再发布前，请核对期刊要求和素材授权。
 
+<details>
+<summary>项目经验与制作记录</summary>
+
+我们把设计和复刻 89 张科学封面的经验，整理成了 3D Cover 这套 AI Agent 技能。做原创时，Agent 会围绕论文的核心发现尝试不同构图。做复刻时，它会在交稿前对照原图，修正结构、材质、光影和排版上的偏差，减少反复改稿。想获得最佳效果，我们推荐优先使用 **GPT-6.3 Astra**，也欢迎尝试其他模型。
+
+> 从制作封面、打磨技能到搭建 CoverLab，整个项目累计处理约 **8.57 亿 tokens**（含缓存读取）。用 GPT-6.3 Astra 批量制作 5 张原创封面，从选题到交付，平均每张用时约 **3 分半钟**，非缓存输入与输出合计约 **2 万 tokens**。
+
+这些是项目历史批次的记录。单次任务的时间和成本受模型、缓存、硬件和场景复杂度影响。
+
+</details>
+
 <a id="english"></a>
+<a id="3d-cover-for-ai-agents"></a>
 
-## 3D Cover for AI Agents
-
-3D Cover is an AI agent skill built from our experience designing and reconstructing 89 scientific covers. For an original design, the agent reads the paper and tries several compositions to find one that makes the key discovery clear. For a reconstruction, it checks the geometry, materials, lighting and typography against the reference and corrects discrepancies before you review the draft. For best results, we recommend starting with **GPT-6.3 Astra**. You can also try other models.
-
-> **We learned the hard way so you don’t have to.**
->
-> Creating the covers, refining the skill and building CoverLab took about **857 million tokens** across the project, including cache reads. In a batch of five original covers made with GPT-6.3 Astra, we averaged about **3.5 minutes** and **20,000 tokens** per cover from topic selection to delivery, counting uncached input and all output.
-
-If your agent supports [SKILL.md](SKILL.md), follow its instructions for loading a skill directory. In Codex, for example, open the folder containing `SKILL.md` and ask Codex to install it as a personal skill named `3d-cover`. Start a new conversation, attach a paper and try this prompt.
-
-```text
-Use $3d-cover to design a cover around the key finding of this paper. Choose the composition and tools, then show me the finished cover and one close-up.
-```
-
-[Explore CoverLab](https://coverlab.scansci.com/) · [Rotate the light knot](https://coverlab.scansci.com/#3d/lab-knot) · [Offline WebGL example](assets/readme/plume.html) · [中文](#cn)
+[Read in English →](./README.en.md)
